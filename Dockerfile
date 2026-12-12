@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:3.24.4
+FROM docker.io/library/alpine:3.25.0
 
 LABEL org.opencontainers.image.source="https://github.com/airtower-luna/hello-ghcr" \
       org.opencontainers.image.title="Container says Meow!" \
